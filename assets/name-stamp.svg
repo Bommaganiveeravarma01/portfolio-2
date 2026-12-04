@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 512" fill="none">
+  <defs>
+    <path id="top" d="M100 245a167 167 0 0 1 334 0"/>
+    <path id="bottom" d="M83 251a184 184 0 0 0 368 0"/>
+    <filter id="grain" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".15" numOctaves="3" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="2.5"/></filter>
+  </defs>
+  <g stroke="#a4432d" filter="url(#grain)" opacity=".91">
+    <circle cx="267" cy="247" r="213" stroke-width="7"/><circle cx="267" cy="247" r="144" stroke-width="4"/>
+    <g stroke-width="5" stroke-linecap="round"><path id="wave" d="M399 202c49-32 71 24 123 20s88-61 136-47 52 28 75 17"/><use href="#wave" y="23"/><use href="#wave" y="46"/><use href="#wave" y="69"/></g>
+    <g fill="#a4432d" stroke="none" font-family="Courier New,monospace" font-weight="700" text-anchor="middle">
+      <text font-size="38" letter-spacing="3"><textPath href="#top" startOffset="50%">VEERA VARMA</textPath></text>
+      <text font-size="38" letter-spacing="3"><textPath href="#bottom" startOffset="50%">BOMMAGANI</textPath></text>
+      <text x="267" y="244" font-size="34">Problem</text><text x="267" y="286" font-size="34">solver.</text>
+      <text x="85" y="262" font-size="28">★</text><text x="448" y="262" font-size="28">★</text>
+    </g>
+  </g>
+</svg>
